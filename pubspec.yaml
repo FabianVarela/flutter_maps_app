@@ -4,8 +4,8 @@ description: Create an application using google Maps and BLoC in Flutter
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.13.0
-  flutter: ^3.47.0
+  sdk: ^3.14.0
+  flutter: ^3.50.0
 
 dependencies:
   bloc: ^9.2.1
